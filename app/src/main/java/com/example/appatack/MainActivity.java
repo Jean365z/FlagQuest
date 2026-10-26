@@ -1,5 +1,6 @@
 package com.example.appatack;
 
+import android.content.ComponentName;
 import android.content.Intent;
 import android.os.Bundle;
 import android.widget.Button;
@@ -24,6 +25,14 @@ public class MainActivity extends AppCompatActivity {
                     Intent intent = new Intent(MainActivity.this, SimpleAttack.class);
                     startActivity(intent);
                 });
+
+        Button btnFlag2 = findViewById(R.id.atackFlags);
+
+        btnFlag2.setOnClickListener(v -> {
+            Intent intent = new Intent(MainActivity.this, Flag4Acivity.class);
+            startActivity(intent);
+        });
+
 
         ViewCompat.setOnApplyWindowInsetsListener(findViewById(R.id.main), (v, insets) -> {
             Insets systemBars = insets.getInsets(WindowInsetsCompat.Type.systemBars());
