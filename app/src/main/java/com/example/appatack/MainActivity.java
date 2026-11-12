@@ -1,6 +1,5 @@
 package com.example.appatack;
 
-import android.content.ComponentName;
 import android.content.Intent;
 import android.os.Bundle;
 import android.widget.Button;
@@ -26,11 +25,17 @@ public class MainActivity extends AppCompatActivity {
                     startActivity(intent);
                 });
 
-        Button btnFlag2 = findViewById(R.id.atackFlags);
+        Button btnFlag4 = findViewById(R.id.btnFlag4);
 
-        btnFlag2.setOnClickListener(v -> {
+        btnFlag4.setOnClickListener(v -> {
             Intent intent = new Intent(MainActivity.this, Flag4Acivity.class);
             startActivity(intent);
+        });
+
+        Button btnFlag5 = findViewById(R.id.btnFlag5);
+
+        btnFlag5.setOnClickListener(v -> {
+            Flag5Activity.getFlag5(this);
         });
 
 
