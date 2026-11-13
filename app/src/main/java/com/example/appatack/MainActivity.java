@@ -38,6 +38,13 @@ public class MainActivity extends AppCompatActivity {
             Flag5Activity.getFlag5(this);
         });
 
+        Button btnFlag7 = findViewById(R.id.btnFlag7);
+
+        btnFlag7.setOnClickListener(v -> {
+            Intent intent = new Intent(MainActivity.this, LifeCycleFlag7.class);
+            startActivity(intent);
+        });
+
 
         ViewCompat.setOnApplyWindowInsetsListener(findViewById(R.id.main), (v, insets) -> {
             Insets systemBars = insets.getInsets(WindowInsetsCompat.Type.systemBars());
