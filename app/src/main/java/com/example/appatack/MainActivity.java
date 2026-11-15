@@ -41,8 +41,7 @@ public class MainActivity extends AppCompatActivity {
         Button btnFlag7 = findViewById(R.id.btnFlag7);
 
         btnFlag7.setOnClickListener(v -> {
-            Intent intent = new Intent(MainActivity.this, LifeCycleFlag7.class);
-            startActivity(intent);
+            LifeCycleFlag7.LaunchItent(this);
         });
 
 
