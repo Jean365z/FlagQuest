@@ -45,6 +45,13 @@ public class MainActivity extends AppCompatActivity {
             LifeCycleFlag7Helper.LaunchItent(this);
         });
 
+        Button btnFlag7and8 = findViewById(R.id.btnReceiveIntents);
+
+        btnFlag7and8.setOnClickListener(v -> {
+            Intent intent = new Intent(MainActivity.this, HextreeReceivingIntentActivity.class);
+            startActivity(intent);
+        });
+
         Button btnCam = findViewById(R.id.btnCamTest);
 
         btnCam.setOnClickListener(v -> {
