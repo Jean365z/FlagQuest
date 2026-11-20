@@ -30,11 +30,15 @@
             android:exported="false"
             android:windowSoftInputMode="adjustResize" />
         <activity
-            android:name=".Flag5Activity"
+            android:name=".Flag5And6Helper"
             android:exported="false"
             android:windowSoftInputMode="adjustResize" />
         <activity
-            android:name=".LifeCycleFlag7"
+            android:name=".LifeCycleFlag7Helper"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name=".Flags5To6Activity"
             android:exported="false"
             android:windowSoftInputMode="adjustResize" />
     </application>

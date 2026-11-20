@@ -35,13 +35,14 @@ public class MainActivity extends AppCompatActivity {
         Button btnFlag5 = findViewById(R.id.btnFlag5);
 
         btnFlag5.setOnClickListener(v -> {
-            Flag5Activity.getFlag5(this);
+            Intent intent = new Intent(MainActivity.this, Flags5To6Activity.class);
+            startActivity(intent);
         });
 
         Button btnFlag7 = findViewById(R.id.btnFlag7);
 
         btnFlag7.setOnClickListener(v -> {
-            LifeCycleFlag7.LaunchItent(this);
+            LifeCycleFlag7Helper.LaunchItent(this);
         });
 
 

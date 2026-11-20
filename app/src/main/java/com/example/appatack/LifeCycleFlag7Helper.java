@@ -6,7 +6,7 @@ import android.content.Intent;
 import android.net.Uri;
 import android.os.Handler;
 
-public class LifeCycleFlag7 {
+public class LifeCycleFlag7Helper {
 
     public static void LaunchItent(Context context){
         String packageName = "io.hextree.attacksurface";
