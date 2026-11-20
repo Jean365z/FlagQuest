@@ -45,6 +45,13 @@ public class MainActivity extends AppCompatActivity {
             LifeCycleFlag7Helper.LaunchItent(this);
         });
 
+        Button btnCam = findViewById(R.id.btnCamTest);
+
+        btnCam.setOnClickListener(v -> {
+            Intent intent = new Intent(MainActivity.this, CamTestActivity.class);
+            startActivity(intent);
+        });
+
 
         ViewCompat.setOnApplyWindowInsetsListener(findViewById(R.id.main), (v, insets) -> {
             Insets systemBars = insets.getInsets(WindowInsetsCompat.Type.systemBars());
