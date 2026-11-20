@@ -3,6 +3,7 @@ package com.example.appatack;
 import android.content.ComponentName;
 import android.content.Intent;
 import android.os.Bundle;
+import android.util.Log;
 import android.widget.Button;
 import androidx.annotation.Nullable;
 import androidx.appcompat.app.AppCompatActivity;
@@ -47,5 +48,6 @@ public class HextreeReceivingIntentActivity extends AppCompatActivity {
     protected void onActivityResult(int requestCode, int resultCode, @Nullable Intent intent){
         super.onActivityResult(requestCode, resultCode, intent);
         Utils.showDialog(this, intent);
+        Log.i("Flag", Utils.dumpIntent(this, intent));
     }
 }

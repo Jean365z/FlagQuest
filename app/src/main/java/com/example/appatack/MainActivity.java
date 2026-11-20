@@ -28,7 +28,7 @@ public class MainActivity extends AppCompatActivity {
         Button btnFlag4 = findViewById(R.id.btnFlag4);
 
         btnFlag4.setOnClickListener(v -> {
-            Intent intent = new Intent(MainActivity.this, Flag4Acivity.class);
+            Intent intent = new Intent(MainActivity.this, Flag4Activity.class);
             startActivity(intent);
         });
 
@@ -45,9 +45,9 @@ public class MainActivity extends AppCompatActivity {
             LifeCycleFlag7Helper.LaunchItent(this);
         });
 
-        Button btnFlag7and8 = findViewById(R.id.btnReceiveIntents);
+        Button btnReceiveIntents = findViewById(R.id.btnReceiveIntents);
 
-        btnFlag7and8.setOnClickListener(v -> {
+        btnReceiveIntents.setOnClickListener(v -> {
             Intent intent = new Intent(MainActivity.this, HextreeReceivingIntentActivity.class);
             startActivity(intent);
         });

@@ -26,15 +26,7 @@
             android:exported="false"
             android:windowSoftInputMode="adjustResize" />
         <activity
-            android:name=".Flag4Acivity"
-            android:exported="false"
-            android:windowSoftInputMode="adjustResize" />
-        <activity
-            android:name=".Flag5And6Helper"
-            android:exported="false"
-            android:windowSoftInputMode="adjustResize" />
-        <activity
-            android:name=".LifeCycleFlag7Helper"
+            android:name=".Flag4Activity"
             android:exported="false"
             android:windowSoftInputMode="adjustResize" />
         <activity

@@ -17,7 +17,7 @@ public class CamTestActivity extends AppCompatActivity {
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
-        setContentView(R.layout.activity_main2);
+        setContentView(R.layout.activity_cam_test);
         ViewCompat.setOnApplyWindowInsetsListener(findViewById(R.id.main), (v, insets) -> {
             Insets systemBars = insets.getInsets(WindowInsetsCompat.Type.systemBars());
             v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom);
@@ -37,7 +37,9 @@ public class CamTestActivity extends AppCompatActivity {
     protected void onActivityResult(int requestCode, int resultCode, @Nullable Intent intent){
         super.onActivityResult(requestCode, resultCode, intent);
         Utils.showDialog(this, intent);
-        Bitmap img = intent.getParcelableExtra("data");
-        ((ImageView) findViewById(R.id.imageView)).setImageBitmap(img);
+        if(intent != null){
+            Bitmap img = intent.getParcelableExtra("data");
+            ((ImageView) findViewById(R.id.imageView)).setImageBitmap(img);
+        }
     }
 }
