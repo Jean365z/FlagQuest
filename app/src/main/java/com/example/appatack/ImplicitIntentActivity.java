@@ -32,12 +32,19 @@ public class ImplicitIntentActivity extends AppCompatActivity {
         });
 
         Intent intent = getIntent();
-        if (intent != null && "io.hextree.attacksurface.ATTACK_ME".equals(intent.getAction())){
-            Utils.dumpIntent(this, intent);
+        if (intent != null && "io.hextree.attacksurface.ATTACK_ME".equals(intent.getAction())) {
             String dumpIntent = Utils.dumpIntent(this, intent);
             Log.i("Flag", dumpIntent);
+
             TextView text = findViewById(R.id.textIntent);
             text.setText(dumpIntent);
+
+            if (getCallingActivity() != null) {
+                Intent result = new Intent();
+                result.putExtra("token", 1094795585);
+                setResult(RESULT_OK, result);
+                finish();
+            }
         }
 
     }

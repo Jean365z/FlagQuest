@@ -1,5 +1,6 @@
 package com.example.appatack;
 
+import android.content.ComponentName;
 import android.content.Intent;
 import android.os.Bundle;
 import android.widget.Button;
@@ -56,6 +57,16 @@ public class MainActivity extends AppCompatActivity {
 
         btnCam.setOnClickListener(v -> {
             Intent intent = new Intent(MainActivity.this, CamTestActivity.class);
+            startActivity(intent);
+        });
+
+        Button btnFlag12 = findViewById(R.id.btnFlag12);
+        btnFlag12.setOnClickListener(v -> {
+            Intent intent = new Intent();
+            intent.setComponent(new ComponentName(
+                    "io.hextree.attacksurface",
+                    "io.hextree.attacksurface.activities.Flag12Activity"));
+            intent.putExtra("LOGIN", true);
             startActivity(intent);
         });
 
