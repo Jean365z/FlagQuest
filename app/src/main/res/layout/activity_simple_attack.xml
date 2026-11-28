@@ -69,12 +69,5 @@
         android:layout_height="wrap_content"
         android:layout_marginTop="16dp"
         android:text="Carregar Intent" />
-    <Button
-        android:id="@+id/btnResetDefaults"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:text="RESETAR PARA PADRÃO"
-        android:layout_marginTop="8dp"
-        android:backgroundTint="#FFC107"/>
 
 </LinearLayout>

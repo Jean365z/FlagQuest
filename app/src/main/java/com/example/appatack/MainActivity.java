@@ -83,6 +83,10 @@ public class MainActivity extends AppCompatActivity {
             startActivity(atackIntent);
         });
 
+        Button btnDeeplink = findViewById(R.id.btnDeeplinkBuilder);
+        btnDeeplink.setOnClickListener(v ->
+                startActivity(new Intent(MainActivity.this, DeeplinkBuilderActivity.class)));
+
 
         ViewCompat.setOnApplyWindowInsetsListener(findViewById(R.id.main), (v, insets) -> {
             Insets systemBars = insets.getInsets(WindowInsetsCompat.Type.systemBars());
