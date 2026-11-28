@@ -47,6 +47,7 @@
             android:windowSoftInputMode="adjustResize">
             <intent-filter>
                 <action android:name="io.hextree.attacksurface.ATTACK_ME" />
+                <action android:name="io.hextree.attacksurface.MUTATE_ME" />
                 <category android:name="android.intent.category.DEFAULT" />
             </intent-filter>
         </activity>

@@ -1,5 +1,8 @@
 package com.example.appatack;
 
+import static com.example.appatack.Utils.dumpIntent;
+
+import android.app.PendingIntent;
 import android.content.Intent;
 import android.os.Bundle;
 import android.util.Log;
@@ -33,7 +36,7 @@ public class ImplicitIntentActivity extends AppCompatActivity {
 
         Intent intent = getIntent();
         if (intent != null && "io.hextree.attacksurface.ATTACK_ME".equals(intent.getAction())) {
-            String dumpIntent = Utils.dumpIntent(this, intent);
+            String dumpIntent = dumpIntent(this, intent);
             Log.i("Flag", dumpIntent);
 
             TextView text = findViewById(R.id.textIntent);
@@ -45,6 +48,26 @@ public class ImplicitIntentActivity extends AppCompatActivity {
                 setResult(RESULT_OK, result);
                 finish();
             }
+        } else if (intent != null && "io.hextree.attacksurface.MUTATE_ME".equals(intent.getAction())) {
+            PendingIntent pendingIntent = (PendingIntent) getIntent().getParcelableExtra("pending_intent");
+            if (pendingIntent != null) {
+                String dumpPendigIntent = dumpIntent(this, intent);
+                Log.i("Teste", dumpPendigIntent);
+                TextView text = findViewById(R.id.textIntent);
+                text.setText(dumpPendigIntent);
+                try {
+                    Intent mutatedIntent = new Intent();
+                    mutatedIntent.putExtra("code", 42);
+                    pendingIntent.send(this, 0, mutatedIntent);
+                } catch (Exception e){
+                    e.printStackTrace();
+                }
+            }
+        } else if (intent != null) {
+            String dumpIntent = dumpIntent(this, intent);
+            Log.i("Flag", dumpIntent);
+            TextView text = findViewById(R.id.textIntent);
+            text.setText(dumpIntent);
         }
 
     }
