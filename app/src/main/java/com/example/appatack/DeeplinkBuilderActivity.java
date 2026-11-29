@@ -22,21 +22,16 @@ public class DeeplinkBuilderActivity extends AppCompatActivity {
         edtLink.setText("hex://flag?action=give-me");
 
         Button btnOpen = findViewById(R.id.btnOpenDeeplink);
-        btnOpen.setOnClickListener(v -> abrirDeeplink());
+        btnOpen.setOnClickListener(v -> openDeeplink());
     }
 
-    private void abrirDeeplink() {
+    private void openDeeplink() {
         String link = edtLink.getText().toString().trim();
 
         Intent intent = new Intent(Intent.ACTION_VIEW, Uri.parse(link));
         intent.addCategory(Intent.CATEGORY_DEFAULT);
         intent.addCategory(Intent.CATEGORY_BROWSABLE);
-
-        // O flag13 exige que esse extra exista; qualquer valor não nulo serve.
         intent.putExtra("com.android.browser.application_id", getPackageName());
-
-        // Para este desafio, força o destino. Para um builder genérico,
-        // remova esta linha e deixe o sistema resolver pelo filtro.
         intent.setComponent(new ComponentName(
                 "io.hextree.attacksurface",
                 "io.hextree.attacksurface.activities.Flag13Activity"));
