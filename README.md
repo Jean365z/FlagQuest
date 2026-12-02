@@ -95,6 +95,10 @@ Este é um projeto pessoal de estudo. Use as técnicas apresentadas aqui apenas 
 
 O aplicativo `io.hextree.attacksurface`, o laboratório e as flags pertencem ao Hextree.io. Este repositório não é afiliado oficialmente ao curso.
 
+## Licença
+
+Este projeto está licenciado sob a licença MIT. Veja [LICENSE](LICENSE).
+
 ## Status
 
 Projeto em andamento e sem compromisso de manutenção. O código é experimental, com atalhos e valores específicos de cada desafio; não é um exemplo de arquitetura limpa nem uma ferramenta de ataque pronta para uso.
