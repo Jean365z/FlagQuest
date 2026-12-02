@@ -22,6 +22,6 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "AppAtack"
+rootProject.name = "FlagQuest"
 include(":app")
  

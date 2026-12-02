@@ -1,4 +1,4 @@
-package com.example.appatack;
+package com.example.flagquest;
 
 import android.os.Bundle;
 import android.widget.Button;

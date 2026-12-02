@@ -1,6 +1,6 @@
-package com.example.appatack;
+package com.example.flagquest;
 
-import static com.example.appatack.Utils.dumpIntent;
+import static com.example.flagquest.Utils.dumpIntent;
 
 import android.app.PendingIntent;
 import android.content.Intent;

@@ -1,4 +1,4 @@
-package com.example.appatack;
+package com.example.flagquest;
 
 import android.app.PendingIntent;
 import android.content.ComponentName;

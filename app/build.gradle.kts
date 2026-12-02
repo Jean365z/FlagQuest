@@ -3,13 +3,13 @@ plugins {
 }
 
 android {
-    namespace = "com.example.appatack"
+    namespace = "com.example.flagquest"
     compileSdk {
         version = release(37)
     }
 
     defaultConfig {
-        applicationId = "com.example.appatack"
+        applicationId = "com.example.flagquest"
         minSdk = 31
         targetSdk = 37
         versionCode = 1
